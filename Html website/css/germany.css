@@ -1,0 +1,114 @@
+/*Webpage Styling*/
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/*Headings*/
+h1 {
+    color: #20252b;
+    text-align: center;
+}
+
+/*Paragraph styling*/
+p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/*Header styling*/
+.site-header {
+    background-color: #20252b;
+    padding: 20px;
+}
+
+/*links*/
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+/*link appearance*/
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/*Images*/
+img {
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Destination card container */
+.destinations {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Main destination card */
+.destination-card {
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+/* Destination image */
+.destination-image {
+    width: 40%;
+    object-fit: cover;
+}
+
+/* Text inside the card */
+.destination-content {
+    padding: 25px;
+    flex: 1;
+}
+
+/* Card heading */
+.destination-content h2 {
+    color: #1d3557;
+    margin-top: 0;
+}
+
+/* Card paragraphs */
+.destination-content p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* List styling */
+.destination-content ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.site-footer {
+    color: white;
+    text-align: center; 
+}
+
+.video-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
