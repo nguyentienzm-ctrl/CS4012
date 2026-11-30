@@ -89,7 +89,7 @@ a {
 
 /* 3. HERO SECTION (Background image + Left-aligned text box) */
 .hero-section {
-    background-image: url("../image/2b4c8c19905277cd5d293a99a64bd221.jpg");
+    background-image: url("../image/Hero_banner.jpg");
     background-color: #334155; /* Fallback background color if the image fails to load */
     background-size: cover;
     background-position: center;
