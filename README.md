@@ -11,8 +11,8 @@ A collaborative HTML5 and CSS3 travel guide website developed for the **CS4012**
 | Member Name | Student ID | GitHub Username | Assigned Page |
 | :--- | :--- | :--- | :--- |
 | [Tien Nhat Minh Nguyen] | [26324555] | `nguyentienzm-ctrl` | Homepage (`index.html`) |
-| Cian Whyte | `26434431` | [Cian's GitHub] | Germany Guide (`germany.html`) |
-| [John Ryan ] | [26458144] | `Jryano97` | Australia Guide (`australia.html`) |
+| [Cian Whyte] | [26434431] | [cianthew] | Germany Guide (`germany.html`) |
+| [John Ryan ] | [26458144] | [Jryano97] | Australia Guide (`australia.html`) |
 
 ## Project Structure
 ```text
