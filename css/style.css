@@ -1,6 +1,4 @@
-/* =========================================================
-   1. GLOBAL BASE STYLES & RESET
-   ========================================================= */
+/* 1. GLOBAL BASE STYLES & RESET */
 * {
     box-sizing: border-box; /* Include padding and border in total width and height */
     margin: 0;
@@ -60,9 +58,7 @@ a {
     background-color: #92400e;
 }
 
-/* =========================================================
-   2. HEADER & NAVIGATION (Flexbox)
-   ========================================================= */
+/* 2. HEADER & NAVIGATION (Flexbox)*/
 .site-header {
     background-color: #1a365d;
     color: #ffffff;
@@ -91,11 +87,9 @@ a {
     text-decoration: underline;
 }
 
-/* =========================================================
-   3. HERO SECTION (Background image + Left-aligned text box)
-   ========================================================= */
+/* 3. HERO SECTION (Background image + Left-aligned text box) */
 .hero-section {
-    background-image: url("image/.jpg");
+    background-image: url("../image/2b4c8c19905277cd5d293a99a64bd221.jpg");
     background-color: #334155; /* Fallback background color if the image fails to load */
     background-size: cover;
     background-position: center;
@@ -120,9 +114,7 @@ a {
     margin-bottom: 25px;
 }
 
-/* =========================================================
-   4. ABOUT US SECTION (Two-column layout: image left, text right via Flexbox)
-   ========================================================= */
+/* 4. ABOUT US SECTION (Two-column layout: image left, text right via Flexbox)*/
 .about-grid {
     display: flex;
     align-items: center;
@@ -152,9 +144,7 @@ a {
     color: #444444;
 }
 
-/* =========================================================
-   5. TOP DESTINATIONS SECTION (Two destination cards side by side via Flexbox)
-   ========================================================= */
+/* 5. TOP DESTINATIONS SECTION (Two destination cards side by side via Flexbox)*/
 .destinations-section {
     background-color: #f4f6f8;
 }
@@ -204,9 +194,7 @@ a {
     text-decoration: underline;
 }
 
-/* =========================================================
-   6. CONTACT US SECTION (Centered contact form)
-   ========================================================= */
+/* 6. CONTACT US SECTION (Centered contact form)*/
 .contact-container {
     max-width: 650px;
 }
@@ -246,9 +234,7 @@ a {
     font-size: 15px;
 }
 
-/* =========================================================
-   7. FOOTER
-   ========================================================= */
+/* 7. FOOTER */
 .site-footer {
     background-color: #1a365d;
     color: #ffffff;
@@ -271,9 +257,7 @@ a {
     text-decoration: underline;
 }
 
-/* =========================================================
-   8. RESPONSIVE DESIGN FOR MOBILE (Below 768px)
-   ========================================================= */
+/*  8. RESPONSIVE DESIGN FOR MOBILE (Below 768px)*/
 @media (max-width: 768px) {
     /* Stack all horizontal Flexbox layouts vertically into a single column */
     .header-container,
